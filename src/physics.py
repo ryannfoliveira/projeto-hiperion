@@ -1,0 +1,1 @@
+# RF: O sistema deve validar a integridade lógica dos dados antes do processamento
